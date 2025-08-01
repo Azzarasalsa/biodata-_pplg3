@@ -1,0 +1,24 @@
+{
+    "nama": "Azzahra Salsabila",
+    "tempat_lahir" : "Bandung",
+    "tanggal_lahir" : "2008-06_02",
+    "uang" : "true",
+    "alamat" : {
+        "jalan" : "Kp. Landean Girang RT 03 RW 16",
+        "desa" : "Sukamukti",
+        "kecamatan" : "Katapang"
+    },
+    "hobi" : [
+        "Memasak",
+        "Tidur",
+        "Bermain",
+        "Makan"
+
+    ],
+    "kontak" : {
+        "email" : "azzahrasalsabilamarhas@gmail.com",
+        "whatsapp" : "085871747071",
+        "github" : "azzarasalsa",
+        "instagram" : "Azzhrslsaa"
+    }
+}
