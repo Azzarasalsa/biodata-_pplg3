@@ -1,0 +1,54 @@
+[{
+    "name" : "Marigold",
+    "Almanac Statistics" : {
+        "Sun cost" : "50",
+        "Recharge" : "slow",
+        "Toughness" : "normal", 
+        "Special" : "Produces 2 silver orgold coins every 24 seconds",
+        "Coin rate" : "Double",
+        "Appears on" : "big time"
+    },
+    "about" : "She is the first plant the player receives for their Zen Garden (they start out with two Marigolds). In the Zen Garden, she can appear in many different colors and is the least expensive plant."
+
+   },
+
+   {
+    "name" : "Blover",
+    "Almanac statistics" : {
+    "Sun cost" : "100",
+    "Recharge" : "fast",
+    "Special" : " blows away  ballo",
+    "Usage" : " single use, instant"
+    }
+    
+   },
+
+   {
+    "name" : "Umbrella Leaf",
+    "Almanac statistics" : {
+        "Sun cost" : "100",
+        "Recharge" : "fast",
+        "Toughness" : "normal", 
+        "Special" : "Protects adjacent plants from Bungee Zombies and Catapult Zombies"
+   }
+   },
+
+   {
+    "name" : "Cabbage-pult",
+    "Almanac statistics" : {
+        "Sun cost" : "100",
+        "Recharge" : "fast",
+        "Damage" : "normal"  
+}
+},
+
+{
+   "name" : "Cactus" ,
+   "almanac statistics" : {
+     "Sun cost" : "125 sun",
+        "Recharge" : "fast",
+        "Toughness" : "normal", 
+        "range" : " ground and air"
+   }
+
+}]
